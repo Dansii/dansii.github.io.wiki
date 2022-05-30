@@ -13,7 +13,7 @@
 | Vendor prefixy  | :heavy_check_mark:| -webkit-font-smoothing -moz-osx-font-smoothing
 | CSS3 transformace 2D/3D  | :heavy_check_mark:| sign-in/up button
 | CSS3 transitions/animations  | :heavy_check_mark:| sign-in/up button
-| Media queries  | :heavy_check_mark:| +/-, nepsal jsem jich ale nejak to na mobilu vypada neuplne dobre
+| Media queries  | :x:| +/-, nepsal jsem jich ale nejak to na mobilu vypada neuplne dobre
 | Javascript  |
 | OOP přístup  | :heavy_check_mark:| 
 | Použití JS frameworku či knihovny  | :heavy_check_mark: | react app
