@@ -35,11 +35,11 @@ Uzivatel muze prihlasit se na lekce a odhlasit se.
 
 ## Pouzite technologie
 
-react js
-styled components
-localStorage
-react-hook-form
-historyApi
+react js,
+styled components,
+localStorage,
+react-hook-form,
+historyApi,
 effector(state manager for react)
 
 
