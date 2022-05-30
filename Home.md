@@ -1,8 +1,6 @@
 # KAJ-TIME
 
-Original repository - https://gitlab.fel.cvut.cz/grishmir/kaj0time
-
-Code was transfered due to the problems with GitLab Pages.
+Original repository - https://gitlab.fel.cvut.cz/simonda6/reservation-system-ds
 
 | Requirement  | Complete | Where or how |
 | ------------- | ------------- |------------- |
@@ -29,26 +27,49 @@ Code was transfered due to the problems with GitLab Pages.
 | Offline aplikace |:x:| nevyplyva z zadani
 | JS práce se SVG  |:x:| nevyplyva z zadani
 
+## Popis
 
-## Description
+Webova aplikace predstavuje prosty system pro rezervaci tanecnich lekci. 
+Admin muze pridavat nebo mazat lekce 
+Uzivatel muze prihlasit se na lekce a odhlasit se.
 
-The project involves a simple timer that allows you to keep track of the work done. It is possible to enable several timers at the same time, as well as to select a project for a specific timer.
+## Pouzite technologie
 
-It was decided not to use frameworks for a better understanding of JavaScript.
+react js
+styled components
+localStorage
+react-hook-form
+historyApi
+effector(state manager for react)
 
-Application works without any backend, so it does not require an internet connection for using.
 
 ## Manual
 
-First, create a project by clicking on the 'projects' button and then clicking on the plus icon. A standard project will automatically be created and can be changed by clicking on the change icon. After entering press ENTER to save the changes.
-![image](https://user-images.githubusercontent.com/94994950/170844462-c5833a03-521a-430c-8e16-667015573e56.png)
+Projekt obsahuje nekolik stranek
+
+1. https://dansii.github.io/#/sign-in - stranka prihlasovani
+2. https://dansii.github.io/#/sign-up - stranka rezervace
+3. https://dansii.github.io/#/dashboard - hlavni stranka se vsemi lekcemi
+    
+<img width="201" alt="image" src="https://user-images.githubusercontent.com/59777521/171061524-1beba77d-ff0e-49ef-bd61-b28e0ccb2918.png">
+Pomoci tlacitka "Create lesson" (zobrazuje se jenom pro admina) muzete pridat lekce 
+<img width="306" alt="image" src="https://user-images.githubusercontent.com/59777521/171061596-1d54e485-3bca-4ae0-b5eb-da3de676e33a.png">
 
 
-Then click on the Start timer button, in the window that appears, select a name for your timer and project. After confirmation, a timer will be created. 
+Po pridani v tabulce se objevi lekce, na strance je paginace
+<img width="208" alt="image" src="https://user-images.githubusercontent.com/59777521/171061661-6aab8e5b-aafd-474a-869b-c5953fc30216.png">
 
-![image](https://user-images.githubusercontent.com/94994950/170844478-fac89c1d-8142-48cd-8a0d-769c2cf83bcc.png)
+Admin lekce muze smazat pomoci tlacitka 
+<img width="54" alt="image" src="https://user-images.githubusercontent.com/59777521/171061705-15ae38bf-8c14-48a2-9c33-468ac3e2e313.png">
 
-Timer can be stopped by clicking on the pause icon in the active timers section.
+Uzivatel se na lekce muze prihlasit nebo odhasit pomoci tlacitka "+" nebo "-"
+<img width="43" alt="image" src="https://user-images.githubusercontent.com/59777521/171061787-31a1429c-949e-4bc1-b163-03f890896f2d.png">
+<img width="46" alt="image" src="https://user-images.githubusercontent.com/59777521/171061885-bb680bba-9dd1-4a5b-a8b7-25151ecd5322.png">
 
-![image](https://user-images.githubusercontent.com/94994950/170844512-487f722e-a164-4336-b652-867da3988727.png)
+Pak uzivatel muze prejit na stranku s rezerovanymi lekcemi pomoci tlacitka "Reservations"
+<img width="121" alt="image" src="https://user-images.githubusercontent.com/59777521/171061978-80346cdd-b7db-4d60-9f78-5b6b635f4a22.png">
+<img width="1269" alt="image" src="https://user-images.githubusercontent.com/59777521/171062221-17c3e6c8-cf84-483a-8e3a-436a0f8bd573.png">
+
+
+
 
