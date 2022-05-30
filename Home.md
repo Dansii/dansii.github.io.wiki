@@ -1,4 +1,4 @@
-# KAJ-TIME
+# RESERVATION-SYSTEM-DS
 
 Original repository - https://gitlab.fel.cvut.cz/simonda6/reservation-system-ds
 
