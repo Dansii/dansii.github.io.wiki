@@ -27,6 +27,11 @@ Original repository - https://gitlab.fel.cvut.cz/simonda6/reservation-system-ds
 | Offline aplikace |:x:| nevyplyva z zadani
 | JS práce se SVG  |:x:| nevyplyva z zadani
 
+## Prihlasovaci udaje admina
+
+username : admin@mail.com
+password : Password123
+
 ## Popis
 
 Webova aplikace predstavuje prosty system pro rezervaci tanecnich lekci. 
